@@ -10,7 +10,6 @@ CVE-2026-142748 research harness — IIS + ASP.NET Framework pre-auth command ex
 
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Authorized%20Testing%20Only-red)]()
-[![CVE](https://img.shields.io/badge/CVE-2026--142748-critical-critical)]()
 
 ---
 
@@ -117,7 +116,7 @@ python3 --version    # must be 3.8 or newer
 
 ```bash
 # clone (or just copy the .py file)
-git clone https://github.com/<you>/NemesIIS-sniper.git
+git clone https://github.com/Dface1221/NemesIIS-sniper.git
 cd NemesIIS-sniper
 
 # make it executable
