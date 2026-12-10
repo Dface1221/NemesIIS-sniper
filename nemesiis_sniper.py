@@ -59,14 +59,15 @@ from datetime import datetime
 #  presentation
 # ─────────────────────────────────────────────────────────────────────────────
 
+_ANSI_ENABLED = sys.stdout.isatty()
+
+
 class Style:
     """ANSI helpers that degrade gracefully when stdout is not a TTY."""
 
-    _enabled = sys.stdout.isatty()
-
-    @classmethod
-    def _wrap(cls, code: str):
-        if not cls._enabled:
+    @staticmethod
+    def _wrap(code: str):
+        if not _ANSI_ENABLED:
             return lambda s: s
         return lambda s: f"\033[{code}m{s}\033[0m"
 
