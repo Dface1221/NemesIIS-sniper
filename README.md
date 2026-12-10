@@ -541,5 +541,3 @@ Please do not submit:
 
 *For authorized security testing and research only. Use responsibly.*
 ```
-
-All example IPs were already in the `192.168.56.x` local range, so they were left as-is. Domain-style placeholders (`host`) were replaced with `test.com`, and a `https://test.com` entry was added to the bulk-scan list for completeness.
