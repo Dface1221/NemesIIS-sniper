@@ -542,17 +542,4 @@ Please do not submit:
 *For authorized security testing and research only. Use responsibly.*
 ```
 
-### Summary of changes
-
-| Original | Replacement |
-|---|---|
-| `iis-scope` | `NemesIIS-sniper` |
-| `iis_scope.py` | `nemesiis_sniper.py` |
-| `iis-scope` (command alias) | `nemesiis-sniper` |
-| `github.com/<you>/iis-scope.git` | `github.com/<you>/NemesIIS-sniper.git` |
-| `http://192.168.56.10` | `http://192.168.56.10` (already local — kept) |
-| `http://host` | `http://test.com` |
-| `https://192.168.56.12` | `https://192.168.56.12` (already local — kept) |
-| `http://host:80` | `http://test.com:80` |
-
 All example IPs were already in the `192.168.56.x` local range, so they were left as-is. Domain-style placeholders (`host`) were replaced with `test.com`, and a `https://test.com` entry was added to the bulk-scan list for completeness.
