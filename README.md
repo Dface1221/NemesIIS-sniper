@@ -5,7 +5,7 @@ CVE-2026-142748 research harness — IIS + ASP.NET Framework pre-auth command ex
 # NemesIIS-sniper
 
 ---
-> Research harness for **CVE-2026-142748** — unauthenticated remote command
+> Research harness for **CVE-2026-142748** — unauthenticated remote command.
 > execution in Microsoft IIS when ASP.NET Framework is registered.
 
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
